@@ -1,0 +1,51 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.85);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.navlinks a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navlinks a.active,
+.navlinks a:hover {
+    color: orange;
+}
+
+.navlinks button {
+    padding: 8px 14px;
+    background: orange;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.navlinks button:hover {
+    background: #fff;
+    color: black;
+}
+
+@media(max-width:768px){
+    .navbar {
+        flex-direction: column;
+    }
+}

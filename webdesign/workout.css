@@ -1,0 +1,108 @@
+/* SECTION WRAPPER */
+.page-section {
+  position: relative;
+  width: 100vw;       /* full screen width */
+  height: 100vh;      /* full screen height */
+  
+  padding: 40px;
+  color: white;
+}
+
+/* WORKOUT PAGE TITLE */
+.workout-title {
+    font-size: 50px;
+    font-weight: 700;
+    text-align: center;
+    margin: 120px 0 40px;
+    color: #00ffbb;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    animation: slideDown 1.2s ease forwards;
+}
+
+/* Glow effect (soft, not distracting) */
+.workout-title:hover {
+    text-shadow: 0 0 10px #00ffbb88;
+}
+
+/* Animation */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.reminder {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+    color: #49a056;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+
+    /* Soft blinking glow (not distracting) */
+    animation: pulse 1.8s ease-in-out infinite;
+}
+
+/* Animation */
+@keyframes pulse {
+    0% { opacity: 0.6; }
+    50% { opacity: 1; text-shadow: 0 0 12px #00ffbb88; }
+    100% { opacity: 0.6; }
+}
+
+
+
+
+
+/* FULLSCREEN VIDEO */
+.page-section #videoPlayer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;       /* full screen width */
+  min-height: 100vh;      /* full screen height */
+  object-fit: cover;  /* COVER entire screen */
+  z-index: 1;
+}
+
+/* WORKOUT GRID */
+.page-section .workout-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+  z-index: 10;
+  position: relative;
+  margin-top: 20px;
+}
+
+/* CARDS */
+.page-section .card {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  border-radius: 12px;
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255,255,255,0.2);
+  cursor: pointer;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.page-section .card:hover {
+  background: rgba(255,255,255,0.1);
+  transform: translateY(-5px);
+}
+
+.page-section .card h3 {
+  margin-bottom: 8px;
+  font-size: 1.4rem;
+}
+
+.page-section .card p {
+  opacity: 0.8;
+}

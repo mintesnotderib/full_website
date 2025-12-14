@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact – ProFit Gym</title>
+<link rel="stylesheet" href="../webdesign/base.css">
+<link rel="stylesheet" href="../webdesign/navbar.css">
+<link rel="stylesheet" href="../webdesign/hero.css">
+<link rel="stylesheet" href="../webdesign/sections.css">
+<link rel="stylesheet" href="../webdesign/forms.css">
+<link rel="stylesheet" href="../webdesign/lightbox.css">
+<link rel="stylesheet" href="../webdesign/animations.css">
+
+<body>
+<header class="navbar">
+<div class="logo">ProFit Gym</div>
+<nav class="navlinks">
+<a href="index.html">Home</a>
+<a href="workouts.html">Workouts</a>
+<a href="trainers.html">Trainers</a>
+<a href="membership.html">Membership</a>
+<a href="gallery.html">Gallery</a>
+<a href="about.html">About Us</a>
+<a href="contact.html" class="active">Contact</a>
+
+</nav>
+</header>
+
+<section class="page-section fade-section contact-section">
+<h1>Contact Us</h1>
+<div class="contact-grid">
+<div class="contact-info">
+<h2>Our Location</h2>
+<p>Address: Addis Ababa, Ethiopia</p>
+<p>Phone: +251 912 345 678</p>
+<p>Email: info@profitgym.com</p>
+<h2>Follow Us</h2>
+<p>Facebook | Instagram | Twitter</p>
+</div>
+
+<div class="contact-form">
+<form method="POST" action="contact_process.php">
+<input type="text" name="name" placeholder="Full Name" required>
+<input type="email" name="email" placeholder="Email Address" required>
+<input type="text" name="subject" placeholder="Subject" required>
+<textarea name="message" placeholder="Your Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+</div>
+</div>
+</section>
+
+<script src="../webresponsiveness/gym.js"></script>
+</body>
+</html>
