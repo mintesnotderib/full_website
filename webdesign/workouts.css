@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #111; /* deep dark background */
+  color: #fff;
+}
+
+/* Header */
+.workouts-header {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.workouts-header h1 {
+  font-size: 3rem;
+  color: #ffd700; /* gold accent */
+  margin-bottom: 10px;
+}
+
+.workouts-header p {
+  font-size: 1.2rem;
+  color: #ccc;
+}
+
+/* Slider Container */
+.slider-container {
+  position: relative;
+  max-width: 1000px;
+  margin: 50px auto;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+/* Slider Track & Slides */
+.slider-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.slide img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+  filter: brightness(0.9); /* slight dark filter */
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.slide img:hover {
+  transform: scale(1.05);
+  filter: brightness(1);
+}
+
+/* Captions */
+.caption {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: #ffd700;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 12px 18px;
+  border-radius: 12px;
+  max-width: 90%;
+}
+
+.caption h3 {
+  margin: 0 0 5px;
+  font-size: 1.4rem;
+}
+
+.caption p {
+  margin: 0;
+  font-size: 1rem;
+  color: #fff;
+}
+
+/* Slider Arrows */
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(255, 215, 0, 0.6);
+  border: none;
+  color: #111;
+  font-size: 2rem;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.prev { left: 20px; }
+.next { right: 20px; }
+
+.prev:hover, .next:hover {
+  background-color: #ffd700;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+  .slide img { height: 250px; }
+  .caption { font-size: 0.8rem; }
+}
