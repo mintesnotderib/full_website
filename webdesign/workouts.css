@@ -1,64 +1,49 @@
-body {
+/* Body styling only for workouts page */
+body.workouts-page {
   margin: 0;
   font-family: 'Poppins', sans-serif;
-  background-color: #111; /* deep dark background */
+  background-color: #111; /* deep dark background for workouts page */
   color: #fff;
 }
 
-/* Header */
-.workouts-header {
-  text-align: center;
-  padding: 60px 20px;
-}
-
-.workouts-header h1 {
-  font-size: 3rem;
-  color: #ffd700; /* gold accent */
-  margin-bottom: 10px;
-}
-
-.workouts-header p {
-  font-size: 1.2rem;
-  color: #ccc;
-}
-
 /* Slider Container */
-.slider-container {
+.workouts-page .slider-container {
   position: relative;
   max-width: 1000px;
-  margin: 50px auto;
+  margin: 120px auto 50px; /* 120px top to avoid navbar overlap */
   overflow: hidden;
   border-radius: 15px;
+  z-index: 1;
 }
 
 /* Slider Track & Slides */
-.slider-track {
+.workouts-page .slider-track {
   display: flex;
   transition: transform 0.5s ease-in-out;
 }
 
-.slide {
+.workouts-page .slide {
   min-width: 100%;
   box-sizing: border-box;
   position: relative;
 }
 
-.slide img {
+.workouts-page .slide img {
   width: 100%;
   height: 400px;
   object-fit: cover;
   border-radius: 15px;
-  filter: brightness(0.9); /* slight dark filter */
+  filter: brightness(0.9);
   transition: transform 0.3s ease, filter 0.3s ease;
 }
 
-.slide img:hover {
+.workouts-page .slide img:hover {
   transform: scale(1.05);
   filter: brightness(1);
 }
 
 /* Captions */
-.caption {
+.workouts-page .caption {
   position: absolute;
   bottom: 20px;
   left: 20px;
@@ -69,19 +54,20 @@ body {
   max-width: 90%;
 }
 
-.caption h3 {
+.workouts-page .caption h3 {
   margin: 0 0 5px;
   font-size: 1.4rem;
 }
 
-.caption p {
+.workouts-page .caption p {
   margin: 0;
   font-size: 1rem;
   color: #fff;
 }
 
 /* Slider Arrows */
-.prev, .next {
+.workouts-page .prev, 
+.workouts-page .next {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
@@ -95,15 +81,57 @@ body {
   z-index: 10;
 }
 
-.prev { left: 20px; }
-.next { right: 20px; }
+.workouts-page .prev { left: 20px; }
+.workouts-page .next { right: 20px; }
 
-.prev:hover, .next:hover {
+.workouts-page .prev:hover, 
+.workouts-page .next:hover {
   background-color: #ffd700;
+}
+
+/* Workouts header (if used) */
+.workouts-page .workouts-header {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.workouts-page .workouts-header h1 {
+  font-size: 3rem;
+  color: #ffd700; /* gold accent */
+  margin-bottom: 10px;
+}
+
+.workouts-page .workouts-header p {
+  font-size: 1.2rem;
+  color: #ccc;
 }
 
 /* Responsive */
 @media(max-width: 768px) {
-  .slide img { height: 250px; }
-  .caption { font-size: 0.8rem; }
+  .workouts-page .slide img { height: 250px; }
+  .workouts-page .caption { font-size: 0.8rem; }
+}
+/* Workouts Page Header */
+.workouts-header {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(180deg, rgba(0,0,0,0.8), rgba(0,0,0,0.5)), url('../image/workout-bg.jpg') center/cover no-repeat;
+    color: #fff;
+}
+
+.workouts-header h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-shadow: 2px 2px 12px rgba(0,0,0,0.7);
+    letter-spacing: 1px;
+}
+
+.workouts-header p {
+    font-size: 1.2rem;
+    max-width: 800px;
+    margin: auto;
+    color: #ddd;
+    line-height: 1.6;
+    text-shadow: 1px 1px 8px rgba(0,0,0,0.6);
 }
