@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign Up – Boxing Training</title>
+<link rel="stylesheet" href="../webdesign/base.css">
+<link rel="stylesheet" href="../webdesign/signup.css">
+<link rel="stylesheet" href="../webdesign/navbar.css">
+</head>
+<body>
+    <header class="navbar">
+    <div class="logo">ProFit Training Box</div>
+    <nav class="navlinks">
+        <a href="index.html">Home</a>
+        <a href="workouts.html">Workouts</a>
+        <a href="trainers.html">Trainers</a>
+        <a href="membership.html">Membership</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="developers.html">Developers</a>
+    </nav>
+</header>
+
+<div class="signup-form-container">
+    <form method="POST" action="../php/signup.php" class="signup-form">
+        <h2>Create Boxing Account</h2>
+        <p>Register to start your boxing training journey</p>
+
+        <input type="text" name="name" placeholder="Boxer Name" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+        <input type="password" name="password" placeholder="Create Password" required>
+        <input type="password" name="confirm_password" placeholder="Confirm Password" required>
+
+        <button type="submit">Join Boxing Training</button>
+        <p>Already registered? <a href="login.html">Login here</a></p>
+    </form>
+    <script>
+document.querySelector(".signup-form").addEventListener("submit", function (e) {
+    const password = document.querySelector('input[name="password"]').value;
+    const confirmPassword = document.querySelector('input[name="confirm_password"]').value;
+
+    if (password !== confirmPassword) {
+        e.preventDefault(); // stop form submission
+        alert("Passwords do not match!");
+    }
+});
+</script>
+
+</div>
+
+</body>
+</html>

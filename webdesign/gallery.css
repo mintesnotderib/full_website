@@ -10,7 +10,7 @@
   font-size: 3rem;           /* Big and bold */
   font-weight: 700;          /* Strong emphasis */
   text-align: center;        /* Centered on the page */
-  color: #ff8a00;            /* Accent color to stand out */
+  color: green;            /* Accent color to stand out */
   letter-spacing: 2px;       /* Adds spacing for a stylish look */
   margin-bottom: 30px;       /* Space below the heading */
   text-transform: uppercase; /* Optional: makes all letters uppercase */
@@ -23,7 +23,7 @@
   display: block;
   width: 80px;
   height: 4px;
-  background: #ff8a00;
+  background: green;
   margin: 10px auto 0;
   border-radius: 2px;
 }

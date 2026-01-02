@@ -153,6 +153,101 @@
     background: #00d4a1;
     transform: translateY(-3px);
 }
+#plan {
+  padding: 12px 20px;
+  border: 2px solid #333;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #1a1a1a;
+  color: #fff;
+  width: 330px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#plan:hover {
+  border-color: #666;
+  background-color: #2a2a2a;
+}
+
+#plan:focus {
+  outline: none;
+  border-color: #6200ee;
+  box-shadow: 0 0 0 3px rgba(98, 0, 238, 0.2);
+}
+
+#plan option {
+  background-color: #1a1a1a;
+  color: #fff;
+  padding: 10px;
+}
+/* Toast notification */
+.toast {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    padding: 14px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.4s ease;
+    color: white;
+    z-index: 9999;
+}
+
+/* SUCCESS */
+.toast.success {
+    background-color: #28a745;
+}
+
+/* ERROR */
+.toast.error {
+    background-color: #dc3545;
+}
+/* Social Links */
+.social-links {
+   
+    margin-top: 20px;
+}
+
+.social-links a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    color: #ffffff;
+    background: #222;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 25px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+/* Hover effects */
+.social-links a:hover {
+    background: #ff9800;
+    color: #000;
+    transform: translateY(-3px);
+}
+
+/* Optional: different colors per platform */
+.social-links a.facebook:hover {
+    background: #1877f2;
+    color: #fff;
+}
+
+.social-links a.instagram:hover {
+    background: #e1306c;
+    color: #fff;
+}
+
+.social-links a.tiktok:hover {
+    background: #f9f6f6;
+    color: #000000;
+}
+
 
 /* RESPONSIVE */
 @media (max-width: 900px) {

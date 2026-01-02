@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login – Boxing Training</title>
+<link rel="stylesheet" href="../webdesign/base.css">
+<link rel="stylesheet" href="../webdesign/login.css">
+<link rel="stylesheet" href="../webdesign/navbar.css">
+</head>
+<body>
+<header class="navbar">
+    <div class="logo">ProFit Training Box</div>
+    <nav class="navlinks">
+        <a href="index.html">Home</a>
+        <a href="workouts.html">Workouts</a>
+        <a href="trainers.html">Trainers</a>
+        <a href="membership.html">Membership</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="developers.html">Developers</a>
+    </nav>
+</header>
+<div class="login-container">
+    <form method="POST" action="../php/login.php" class="login-form">
+        <h2>Boxing Login</h2>
+        <p>Enter your account details to access your training plan</p>
+
+        <input type="email" name="email" placeholder="email" required>
+        <input type="password" name="password" placeholder="Password" required>
+
+        <button type="submit">Login</button>
+
+        <p class="redirect">New to boxing? <a href="signup.html">Sign Up</a></p>
+    </form>
+</div>
+
+</body>
+</html>

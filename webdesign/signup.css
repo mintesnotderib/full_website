@@ -1,0 +1,76 @@
+/* Sign Up Page Styling */
+body {
+    background: #0f0f0f;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #fff;
+}
+
+.signup-container {
+    width: 100%;
+    max-width: 400px;
+}
+
+.signup-form {
+    background: #1b1b1b;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    display: flex;
+    flex-direction: column;
+}
+
+.signup-form h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #00c853;
+}
+
+.signup-form p {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.signup-form input {
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #2a2a2a;
+    color: #fff;
+}
+
+.signup-form input::placeholder {
+    color: #aaa;
+}
+
+.signup-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #00c853;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.signup-form button:hover {
+    background: #00e676;
+}
+
+.signup-form .redirect {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.signup-form .redirect a {
+    color: #00c853;
+    text-decoration: none;
+}

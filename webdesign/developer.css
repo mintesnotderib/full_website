@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0f0f0f;
+    color: #fff;
+}
+
+.developers-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.developers-section h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #aaa;
+    margin-bottom: 50px;
+}
+
+.developers-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.developer-card {
+    background: #1b1b1b;
+    border-radius: 15px;
+    padding: 25px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    opacity: 0;
+    transform: translateY(40px);
+}
+
+.developer-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+}
+
+.developer-card img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid green;
+    margin-bottom: 15px;
+}
+
+.developer-card h2 {
+    color: green;
+    margin-bottom: 5px;
+}
+
+.role {
+    font-size: 14px;
+    color: #bbb;
+    margin-bottom: 15px;
+}
+
+.info p {
+    font-size: 14px;
+    margin: 6px 0;
+}

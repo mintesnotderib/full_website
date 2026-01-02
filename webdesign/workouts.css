@@ -47,7 +47,7 @@ body.workouts-page {
   position: absolute;
   bottom: 20px;
   left: 20px;
-  color: #ffd700;
+  color: green;
   background: rgba(0, 0, 0, 0.6);
   padding: 12px 18px;
   border-radius: 12px;
@@ -71,7 +71,7 @@ body.workouts-page {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  background-color: rgba(255, 215, 0, 0.6);
+  background-color: green;
   border: none;
   color: #111;
   font-size: 2rem;
@@ -86,7 +86,7 @@ body.workouts-page {
 
 .workouts-page .prev:hover, 
 .workouts-page .next:hover {
-  background-color: #ffd700;
+  background-color: green;
 }
 
 /* Workouts header (if used) */
@@ -97,7 +97,7 @@ body.workouts-page {
 
 .workouts-page .workouts-header h1 {
   font-size: 3rem;
-  color: #ffd700; /* gold accent */
+  color: green; /* gold accent */
   margin-bottom: 10px;
 }
 
